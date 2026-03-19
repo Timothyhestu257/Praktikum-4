@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  padding: 20px 50px;
+  position: absolute;
+  width: 100%;
+  color: white;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+a:hover{
+  color: yellow;
+  text-decoration: underline;
+}
+
+
+.logo {
+  font-weight: bold;
+  color: #ff4d6d;
+}
+
+/* Hero */
+.hero {
+  height: 400px;
+  background: linear-gradient(135deg, #1a1f3c, #0d1025);
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.badge {
+  background: #ff4d6d;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  margin-top: 20px;
+  font-size: 32px;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.hero button {
+  background: #ff4d6d;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: #1a1f3c;
+}
+
+/* Features */
+.features {
+  background: #f3f3f3;
+  padding: 40px 20px;
+}
+
+.features h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.features h3{
+  text-align: left;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  padding-left: 20px;
+  margin: 15px auto;
+  width: 400px;
+  border-radius: 7px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border: 1px solid beige;
+  background-color: beige;
+}
+.card h3{
+  padding-left: 0;
+}
+
+/* Footer */
+footer {
+  background: #1a1f3c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+}
+.container {
+  width: 100%;
+}

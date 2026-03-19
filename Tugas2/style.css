@@ -1,0 +1,43 @@
+.main{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color:  #fdf5e6; 
+}
+.container{
+    width: 60%;
+    height: 800px;
+    background-color: white;
+    border: 2px solid #8b4513;
+    margin: auto;
+}
+.navbar{
+    text-align: center;
+    color: #8b4513;
+}
+.navbar hr{
+    width: 90%;
+    border: 1px solid #8b4513;
+}
+table tr td{
+    border: 2px solid black;
+}
+ 
+.td{
+    color: #555;
+    font-style: italic;
+    padding-bottom: 20px;
+}
+table{
+    border: 2px solid black;
+    margin-left: 15%;
+    margin-right: 10%;
+    padding-inline: 0;
+}
+.dot{
+    border-bottom: 2px dotted black;
+    width: 50%;
+}
+.p{
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+}

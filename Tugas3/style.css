@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    background-color: #ada9a9;
+}
+.navbar{
+    display: flex;
+    background-color: rgb(209,244,255);
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-weight: bold;  
+}
+.link{
+    font-weight: bold;
+}
+.link a{
+    background-color: white;
+    padding: auto;
+    margin: 5px;
+    border-radius: 15px;
+    border: 5px solid white;
+    text-decoration: none;
+    color: black;
+}
+
+.datadiri{
+    margin-top: 20px;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+    background-color: white;
+}
+.profile{
+    display: flex;
+    align-items: flex-start;
+    margin-left: 0;
+
+}
+.datadiri h1{
+    text-align: center;
+}
+img{
+    margin-left: 20px;
+    width: 300px;
+    margin-bottom: 5%;
+    height: auto;
+}
+.text{
+    flex: 1;
+}
+.text2{
+    margin-left: 20px;
+}
+.dos{
+    margin-bottom: 0;
+}
+.des{
+    margin-top: 0;
+}
+.pendidikan{
+    margin-top: 20px;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding: 20px;
+    background-color: white;
+}
+.pendidikan h2{
+    margin-left: 15px;
+}
+.text{
+    margin-left: 150px;
+}
+.sma{
+    border: 1px solid black;
+    padding: 10px;
+    margin-right: 130px;
+    margin-bottom: 10px;
+}
+.kuliah{
+    margin-top: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    margin-right: 130px;
+}
+.pengalaman{
+    margin-top: 20px;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: white;
+}
+.pengalaman h2{
+    text-align: center;
+}
+    
